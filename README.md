@@ -1,49 +1,55 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Naor Avivi: AI-driven product builder and systems navigator" src="assets/header-light.svg" width="100%">
+</picture>
 
-# Hi, I'm Naor 👋
+<p align="center">
+  <a href="https://sheshbesh65.vercel.app"><img alt="Play SheshBesh 65" src="https://img.shields.io/badge/Play-SheshBesh_65-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  &nbsp;
+  <a href="https://github.com/NaorAvivi/na-studio-editor-releases"><img alt="NA Studio Editor releases" src="https://img.shields.io/badge/Releases-NA_Studio_Editor-30363d?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
-**AI-driven product builder · Software Engineering student (13th grade, Practical Engineer track)**
-
-I turn real problems into working products by owning the architecture, the specs and the testing,<br>
-and directing AI coding tools to do most of the typing, while I learn to write that code myself.
-
-[![Play SheshBesh 65](https://img.shields.io/badge/▶_Play-SheshBesh_65-2ea44f?style=for-the-badge)](https://sheshbesh65.vercel.app)
-[![NA Studio releases](https://img.shields.io/badge/Releases-NA_Studio_Editor-3776AB?style=for-the-badge&logo=github)](https://github.com/NaorAvivi/na-studio-editor-releases)
-
-</div>
-
----
-
-## 🧭 About Me
+## About Me
 
 I'm a Software Engineering student, learning Python and computer science fundamentals. Outside class I build things that run in the real world: a smartwatch app for my own Shabbat, a live online backgammon game, a physics duel game for a public games portal, published Roblox games, and a desktop video editor that shipped four releases.
 
 I'm upfront about how I work: **AI tools (mostly Claude) write most of my code.** My job is everything around the code: deciding what to build, designing how the pieces fit, writing specifications precise enough to build from, testing on real devices with real users, and refusing to call something done until it actually works. I'm building my own coding skills in parallel, so I can read, question and fix what the AI produces instead of just trusting it.
 
----
+## How I Build
 
-## ⚙️ How I Build (AI-Driven Engineering)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
+  <img alt="Find the problem, design the system, write the spec, direct the build, test in the real world, debug and iterate" src="assets/workflow-light.svg" width="100%">
+</picture>
 
-| Step | What I do | Example from my projects |
-|---|---|---|
-| **1. Find the problem** | Start from a real need, not a tech demo | My watch had no way to show Shabbat times without touching a phone |
-| **2. Design the system** | Split it into parts, choose the stack, decide what runs where | Game logic in the browser, matchmaking and sign-in on a serverless backend |
-| **3. Write the spec** | Detailed, testable specs and phase-by-phase prompts, with rules the AI must not break | A 13-part phased spec for Snow Wars: one approved phase at a time, no invented prices |
-| **4. Direct the build** | Guide the AI one phase at a time, review the output, push back when it's wrong | Rejecting a feature that worked in a test but confused older players |
-| **5. Test in the real world** | Real hardware, real users, edge cases, measurements | Battery-drain test runs on the watch; my father as the first backgammon tester |
-| **6. Debug and iterate** | Reproduce, measure, fix the cause, re-test | Turning a dead battery mid-Shabbat into a measured power budget |
+| Step | In practice |
+|---|---|
+| **Find the problem** | My watch had no way to show Shabbat times without touching a phone |
+| **Design the system** | Game logic in the browser; matchmaking and sign-in on a serverless backend |
+| **Write the spec** | A 13-part phased spec for Snow Wars: one approved phase at a time, no invented prices |
+| **Direct the build** | Rejecting a layout that worked in a test but confused older players |
+| **Test in the real world** | Battery-drain test runs on the watch; my father as the first backgammon tester |
+| **Debug & iterate** | Turning a dead battery mid-Shabbat into a measured power budget |
 
 **What this gives me:** product intuition, system-level thinking, and a habit of verifying instead of assuming.<br>
-**What I'm still building:** fluency in writing and debugging code by hand. See [Currently Learning](#-currently-learning).
+**What I'm still building:** fluency in writing and debugging code by hand. See [Currently Learning](#currently-learning).
 
----
+## Projects at a Glance
 
-## 🚀 Featured Projects
+| Project | Platform | Stack | Status |
+|---|---|---|---|
+| [**Shabbat App**](#shabbat-app-for-garmin) | Garmin smartwatch | Monkey C, Hebcal API | In use |
+| [**Wobble Duel**](#wobble-duel-physics-artillery-duel) | Browser · CrazyGames | JavaScript, Firebase | Submission in progress |
+| [**SheshBesh 65**](#sheshbesh-65-online-backgammon) | Web and mobile | JavaScript, Vercel, Firebase | [Live](https://sheshbesh65.vercel.app) |
+| [**BLOX-Z · Lane Crew · Snow Wars**](#roblox-games) | Roblox | Luau | 2 published, 1 in testing |
+| [**NA Studio Editor**](#local-ai-video-editor-na-studio-editor) | Windows desktop | Python, PyTorch, FFmpeg | On hold, by decision |
 
-### ⌚ Shabbat App for Garmin
-![Monkey C](https://img.shields.io/badge/Monkey_C-Connect_IQ-000000?style=flat&logo=garmin&logoColor=white)
-![Hebcal API](https://img.shields.io/badge/API-Hebcal-4B8BBE?style=flat)
-![Status](https://img.shields.io/badge/status-in_daily_use-2ea44f?style=flat)
+## Featured Projects
+
+### Shabbat App for Garmin
+![Monkey C](https://img.shields.io/badge/Monkey_C-Connect_IQ-000000?style=flat-square&logo=garmin&logoColor=white)
+![Hebcal API](https://img.shields.io/badge/API-Hebcal-4B8BBE?style=flat-square)
+![Status](https://img.shields.io/badge/status-in_use-2ea44f?style=flat-square)
 
 A watch app for the Garmin Instinct 2X that shows the time, the weekly Torah portion, and candle-lighting and Havdalah times for the next Shabbat or holiday, with no phone needed during Shabbat.
 
@@ -57,13 +63,11 @@ A watch app for the Garmin Instinct 2X that shows the time, the weekly Torah por
   - Added a startup check that warns when the wrist heart-rate sensor is on, since the app can't switch it off itself.
 - **Outcome:** The watch now lasts a full Shabbat.
 
----
-
-### 🎯 Wobble Duel: Physics Artillery Duel
-![JavaScript](https://img.shields.io/badge/JavaScript-Canvas-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Firebase](https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=flat&logo=firebase&logoColor=black)
-![CrazyGames](https://img.shields.io/badge/platform-CrazyGames-6842FF?style=flat)
-![Status](https://img.shields.io/badge/status-CrazyGames_submission_in_progress-orange?style=flat)
+### Wobble Duel: Physics Artillery Duel
+![JavaScript](https://img.shields.io/badge/JavaScript-Canvas-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![CrazyGames](https://img.shields.io/badge/platform-CrazyGames-6842FF?style=flat-square)
+![Status](https://img.shields.io/badge/status-submission_in_progress-orange?style=flat-square)
 
 A turn-based rooftop throwing duel in the spirit of Bowmasters, built for the CrazyGames web portal in plain HTML/JS with no game engine.
 
@@ -76,13 +80,11 @@ A turn-based rooftop throwing duel in the spirit of Bowmasters, built for the Cr
   - 12 fighters with special abilities, a 20-floor tower mode with bosses, online rooms with friend codes, practice mini-games, daily missions and a shop.
   - The shop follows CrazyGames' rules (loot boxes never cost real money).
 
----
-
-### 🎲 SheshBesh 65: Online Backgammon
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-Serverless-000000?style=flat&logo=vercel&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Status](https://img.shields.io/badge/status-live-2ea44f?style=flat)
+### SheshBesh 65: Online Backgammon
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-Serverless-000000?style=flat-square&logo=vercel&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Status](https://img.shields.io/badge/status-live-2ea44f?style=flat-square)
 
 **[Play it → sheshbesh65.vercel.app](https://sheshbesh65.vercel.app)** · also submitted to CrazyGames
 
@@ -97,10 +99,8 @@ A complete backgammon game for desktop and phone, with a full rule engine, compu
 - **Judgment call:** Play-money coins that can be wagered look legally close to a casino. **I deferred real-money purchases until after a legal check**, instead of shipping them.
 - **Known limitation:** Coins and XP are still written by the client, so they aren't cheat-proof until they move to the server.
 
----
-
-### 🎮 Roblox Games (3 titles)
-![Luau](https://img.shields.io/badge/Luau-Roblox_Studio-00A2FF?style=flat&logo=roblox&logoColor=white)
+### Roblox Games
+![Luau](https://img.shields.io/badge/Luau-Roblox_Studio-00A2FF?style=flat-square&logo=roblox&logoColor=white)
 
 | Game | What it is | Systems I designed and directed | Status |
 |---|---|---|---|
@@ -110,13 +110,11 @@ A complete backgammon game for desktop and phone, with a full rule engine, compu
 
 For BLOX-Z I also launched a YouTube Shorts series and used the retention data (how many viewers kept watching past the first seconds) to redesign the openings of later videos.
 
----
-
-### 🎬 Local AI Video Editor (NA Studio Editor)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-CUDA-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-video-007808?style=flat&logo=ffmpeg&logoColor=white)
-![Status](https://img.shields.io/badge/status-on_hold_(deliberate)-lightgrey?style=flat)
+### Local AI Video Editor (NA Studio Editor)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-CUDA-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-video-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![Status](https://img.shields.io/badge/status-on_hold_by_decision-lightgrey?style=flat-square)
 
 A Windows desktop app that turns a raw talking-head clip into a finished short video **fully offline**. It downloads and runs open-source AI models on the user's own GPU.
 
@@ -128,37 +126,27 @@ A Windows desktop app that turns a raw talking-head clip into a finished short v
 - **Shipped:** Four installer releases with signed over-the-air updates and licensing.
 - **The decision:** In my tests, the free local model handled only 4 of 13 editing requests correctly, against 12-13 of 13 for paid cloud models. The bottleneck wasn't the engineering, it was the model's judgment. **I put the project on hold on purpose** instead of polishing something that couldn't meet the bar. The code and the full engineering notes are archived.
 
----
-
-### 🧪 Also Built
+### Also Built
 - **Short-form video pipeline:** An AI-directed editing toolkit (Remotion and FFmpeg) that I used to deliver sample reels to real creators.
 - **Trading-bot research (paper trading only):** Turned a simple ETF bot into a test bench with walk-forward validation and statistical significance checks. Honest result: no reliable edge, so it stays a learning project.
 
----
-
-## 📚 Currently Learning
+## Currently Learning
 
 - **Python:** core syntax, OOP, writing and reading code without AI
 - **CS fundamentals:** data structures, algorithms, complexity
 - **Exploring:** Unreal Engine 5, for a first-person zombie shooter I've prototyped in the browser
 
----
+## Tools I Work With
 
-## 🛠️ Tools I Work With
+![Claude](https://img.shields.io/badge/Claude-AI_pair_engineer-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=roblox&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 
-![Claude](https://img.shields.io/badge/Claude-AI_pair_engineer-D97757?style=flat&logo=anthropic&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat&logo=roblox&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white)
+<br>
 
----
-
-<div align="center">
-
-*I don't measure my work in lines typed. I measure it in problems solved and products that hold up when real people use them.*
-
-</div>
+<p align="center"><i>I don't measure my work in lines typed. I measure it in problems solved and products that hold up when real people use them.</i></p>
