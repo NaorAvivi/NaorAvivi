@@ -34,22 +34,20 @@ I'm upfront about how I work: **AI tools (mostly Claude) write most of my code.*
 **What this gives me:** product intuition, system-level thinking, and a habit of verifying instead of assuming.<br>
 **What I'm still building:** fluency in writing and debugging code by hand. See [Currently Learning](#currently-learning).
 
-## Projects at a Glance
-
-| Project | Platform | Stack | Status |
-|---|---|---|---|
-| [**Shabbat App**](#shabbat-app-for-garmin) | Garmin smartwatch | Monkey C, Hebcal API | In use |
-| [**Wobble Duel**](#wobble-duel-physics-artillery-duel) | Browser · CrazyGames | JavaScript, Firebase | Submission in progress |
-| [**SheshBesh 65**](#sheshbesh-65-online-backgammon) | Web and mobile | JavaScript, Vercel, Firebase | [Live](https://sheshbesh65.vercel.app) |
-| [**BLOX-Z · Lane Crew · Snow Wars**](#roblox-games) | Roblox | Luau | 2 published, 1 in testing |
-| [**NA Studio Editor**](#local-ai-video-editor-na-studio-editor) | Windows desktop | Python, PyTorch, FFmpeg | On hold, by decision |
-
 ## Featured Projects
+
+<p align="center">
+<a href="#shabbat-app-for-garmin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-shabbat-dark.svg"><img alt="Shabbat App: Garmin smartwatch, in use" src="assets/card-shabbat-light.svg" width="49%"></picture></a>
+<a href="#wobble-duel-physics-artillery-duel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wobble-dark.svg"><img alt="Wobble Duel: browser game, CrazyGames submission in progress" src="assets/card-wobble-light.svg" width="49%"></picture></a>
+<a href="#sheshbesh-65-online-backgammon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sheshbesh-dark.svg"><img alt="SheshBesh 65: web and mobile backgammon, live" src="assets/card-sheshbesh-light.svg" width="49%"></picture></a>
+<a href="#roblox-games"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-roblox-dark.svg"><img alt="Roblox Games: 2 published, 1 in testing" src="assets/card-roblox-light.svg" width="49%"></picture></a>
+<a href="#local-ai-video-editor-na-studio-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nastudio-dark.svg"><img alt="NA Studio Editor: offline AI video editor, on hold by decision" src="assets/card-nastudio-light.svg" width="49%"></picture></a>
+<a href="#also-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-more-dark.svg"><img alt="More builds: video pipeline and trading research" src="assets/card-more-light.svg" width="49%"></picture></a>
+</p>
 
 ### Shabbat App for Garmin
 ![Monkey C](https://img.shields.io/badge/Monkey_C-Connect_IQ-000000?style=flat-square&logo=garmin&logoColor=white)
 ![Hebcal API](https://img.shields.io/badge/API-Hebcal-4B8BBE?style=flat-square)
-![Status](https://img.shields.io/badge/status-in_use-2ea44f?style=flat-square)
 
 A watch app for the Garmin Instinct 2X that shows the time, the weekly Torah portion, and candle-lighting and Havdalah times for the next Shabbat or holiday, with no phone needed during Shabbat.
 
@@ -67,7 +65,6 @@ A watch app for the Garmin Instinct 2X that shows the time, the weekly Torah por
 ![JavaScript](https://img.shields.io/badge/JavaScript-Canvas-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Firebase](https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![CrazyGames](https://img.shields.io/badge/platform-CrazyGames-6842FF?style=flat-square)
-![Status](https://img.shields.io/badge/status-submission_in_progress-orange?style=flat-square)
 
 A turn-based rooftop throwing duel in the spirit of Bowmasters, built for the CrazyGames web portal in plain HTML/JS with no game engine.
 
@@ -84,7 +81,6 @@ A turn-based rooftop throwing duel in the spirit of Bowmasters, built for the Cr
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-Serverless-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Status](https://img.shields.io/badge/status-live-2ea44f?style=flat-square)
 
 **[Play it → sheshbesh65.vercel.app](https://sheshbesh65.vercel.app)** · also submitted to CrazyGames
 
@@ -114,7 +110,6 @@ For BLOX-Z I also launched a YouTube Shorts series and used the retention data (
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-CUDA-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-video-007808?style=flat-square&logo=ffmpeg&logoColor=white)
-![Status](https://img.shields.io/badge/status-on_hold_by_decision-lightgrey?style=flat-square)
 
 A Windows desktop app that turns a raw talking-head clip into a finished short video **fully offline**. It downloads and runs open-source AI models on the user's own GPU.
 
@@ -138,14 +133,10 @@ A Windows desktop app that turns a raw talking-head clip into a finished short v
 
 ## Tools I Work With
 
-![Claude](https://img.shields.io/badge/Claude-AI_pair_engineer-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=roblox&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+  <img alt="Tools: Claude, Python, JavaScript, Luau, Monkey C, Roblox Studio, Garmin Connect IQ, CrazyGames SDK, Vercel, Firebase, FFmpeg, Remotion, PyTorch, llama.cpp, Whisper" src="assets/tools-light.svg" width="100%">
+</picture>
 
 <br>
 
