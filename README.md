@@ -4,11 +4,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://sheshbesh65.vercel.app"><img alt="Play SheshBesh 65" src="https://img.shields.io/badge/Play-SheshBesh_65-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  &nbsp;
-  <a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><img alt="Play BLOX-Z on Roblox" src="https://img.shields.io/badge/Play-BLOX--Z_on_Roblox-e2231a?style=for-the-badge&logo=roblox&logoColor=white"></a>
-  &nbsp;
-  <a href="#wobble-duel-physics-artillery-duel"><img alt="Wobble Duel: awaiting approval on CrazyGames" src="https://img.shields.io/badge/In_review-Wobble_Duel-d29922?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://sheshbesh65.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-sheshbesh-dark.svg"><img alt="Play SheshBesh 65 (live on the web)" src="assets/btn-sheshbesh-light.svg" width="32%"></picture></a>
+  <a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-bloxz-dark.svg"><img alt="Play BLOX-Z (live on Roblox)" src="assets/btn-bloxz-light.svg" width="32%"></picture></a>
+  <a href="#wobble-duel-physics-artillery-duel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-wobble-dark.svg"><img alt="Wobble Duel: in review on CrazyGames" src="assets/btn-wobble-light.svg" width="32%"></picture></a>
 </p>
 
 ## About Me
