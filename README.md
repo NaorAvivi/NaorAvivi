@@ -19,13 +19,13 @@
 
 ## 🎮 Projects
 
+<a href="https://github.com/NaorAvivi/shabbat-watch-garmin"><img alt="Shabbat App spotlight: a Garmin watch app worn every Shabbat. 8-10% battery for a whole Shabbat, step counting turned off, 15 days offline from one request, a 3-second hold to exit." src="assets/spotlight-shabbat.svg" width="100%"></a>
+
 <p align="center">
-<a href="https://github.com/NaorAvivi/shabbat-watch-garmin"><img alt="Shabbat App: Garmin smartwatch app, in use" src="assets/card-shabbat.svg" width="49%"></a>
 <a href="#-projects"><img alt="Wobble Duel: browser game in review on CrazyGames" src="assets/card-wobble.svg" width="49%"></a>
 <a href="https://sheshbesh65.vercel.app"><img alt="SheshBesh 65: live backgammon" src="assets/card-sheshbesh.svg" width="49%"></a>
 <a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><img alt="BLOX-Z: live on Roblox" src="assets/card-bloxz.svg" width="49%"></a>
 <a href="#-projects"><img alt="NA Studio Editor: paused by test data" src="assets/card-nastudio.svg" width="49%"></a>
-<a href="#-projects"><img alt="More builds" src="assets/card-more.svg" width="49%"></a>
 </p>
 
 | Project | Link | What I'm proud of | Status |
@@ -36,6 +36,7 @@
 | 🧟 **BLOX-Z** | [Play](https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival) | AI teammates, **purchases that can't be granted twice** | 🟢 Live |
 | 🚗 **Lane Crew** · ❄️ **Snow Wars** | | Two more Roblox games | 🟣 In development |
 | 🎬 **NA Studio Editor** | | Paused on purpose: the local model got **4 of 13** right | ⚪ On hold |
+| 🧪 **More builds** | | A video pipeline for creators, a paper-trading research bench | 🧪 Experiments |
 
 ## 📚 Learning now
 
@@ -44,16 +45,19 @@
 
 ## 🛠️ Technologies
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Luau">
-<img src="https://img.shields.io/badge/Monkey_C-000000?style=for-the-badge&logo=garmin&logoColor=white" alt="Monkey_C">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-<img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox_Studio">
-<img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg">
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+<p align="center">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="33" alt="JavaScript">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="33" alt="Python">
+<img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" height="33" alt="Luau">
+<img src="https://img.shields.io/badge/Monkey_C-000000?style=for-the-badge&logo=garmin&logoColor=white" height="33" alt="Monkey_C">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="33" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="33" alt="CSS3">
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" height="33" alt="Firebase">
+<br>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" height="33" alt="Vercel">
+<img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" height="33" alt="Roblox_Studio">
+<img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" height="33" alt="FFmpeg">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" height="33" alt="PyTorch">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="33" alt="Git">
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" height="33" alt="Claude">
+</p>
