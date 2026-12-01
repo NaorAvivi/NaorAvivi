@@ -9,8 +9,6 @@
   <a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><img alt="Play BLOX-Z on Roblox" src="https://img.shields.io/badge/Play-BLOX--Z_on_Roblox-e2231a?style=for-the-badge&logo=roblox&logoColor=white"></a>
   &nbsp;
   <a href="#wobble-duel-physics-artillery-duel"><img alt="Wobble Duel: awaiting approval on CrazyGames" src="https://img.shields.io/badge/In_review-Wobble_Duel-d29922?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  &nbsp;
-  <a href="https://github.com/NaorAvivi/na-studio-editor-releases"><img alt="NA Studio Editor releases" src="https://img.shields.io/badge/Releases-NA_Studio_Editor-30363d?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ## About Me
