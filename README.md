@@ -15,7 +15,7 @@
 
 I'm a Software Engineering student. Outside class I build things that real people use: a watch app I wear every Shabbat, an online backgammon game, a live Roblox game, and a browser game now in review on CrazyGames.
 
-**How I work:** AI coding assistants (mostly Claude) write most of my code, and I say so openly. My part is choosing what to build, designing how it fits together, testing it on real devices and real people, and not calling it done until it works. In parallel I'm learning to write and debug code myself ([what I'm learning now](#now)).
+**How I work:** AI coding assistants (mostly Claude) write most of my code, and I say so openly. My part is choosing what to build, designing how it fits together, testing it on real devices and with real users, and not calling it done until it works. In parallel I'm learning to write and debug code myself ([what I'm learning now](#now)).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
@@ -64,7 +64,7 @@ Backgammon for desktop and phone: a full rule engine, computer opponents, and on
 
 <p align="center"><a href="https://sheshbesh65.vercel.app"><img alt="SheshBesh 65 board" src="assets/shot-sheshbesh.jpg" width="80%"></a></p>
 
-- **Tested on real people:** my father couldn't use the sideways-only phone layout, so I redesigned the board to work held either way.
+- **Tested with real players:** my father couldn't use the sideways-only phone layout, so I redesigned the board to work held either way.
 - **Deliberate choice:** wagering play-money coins looks legally close to a casino, so I held back real-money purchases until a legal check.
 - **Known limitation:** coins and XP are still written by the client, so they aren't cheat-proof yet.
 
