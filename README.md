@@ -140,4 +140,7 @@ A Windows desktop app that turns a raw talking-head clip into a finished short v
 
 <br>
 
-<p align="center"><i>I don't measure my work in lines typed. I measure it in problems solved and products that hold up when real people use them.</i></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img alt="I don't measure my work in lines typed. I measure it in problems solved and products that hold up when real people use them." src="assets/footer-light.svg" width="100%">
+</picture>
