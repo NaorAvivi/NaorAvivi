@@ -24,14 +24,7 @@ I'm a Software Engineering student. Outside class I build things that real peopl
 
 ## Projects
 
-<p align="center">
-<a href="#shabbat-app-for-garmin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-shabbat-dark.svg"><img alt="Shabbat App: Garmin smartwatch, in use" src="assets/card-shabbat-light.svg" width="49%"></picture></a>
-<a href="#wobble-duel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wobble-dark.svg"><img alt="Wobble Duel: browser game, awaiting approval on CrazyGames" src="assets/card-wobble-light.svg" width="49%"></picture></a>
-<a href="#sheshbesh-65"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sheshbesh-dark.svg"><img alt="SheshBesh 65: web and mobile backgammon, live" src="assets/card-sheshbesh-light.svg" width="49%"></picture></a>
-<a href="#roblox-games"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-roblox-dark.svg"><img alt="Roblox Games: BLOX-Z live, 2 more in development" src="assets/card-roblox-light.svg" width="49%"></picture></a>
-<a href="#na-studio-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nastudio-dark.svg"><img alt="NA Studio Editor: offline AI video editor, on hold by decision" src="assets/card-nastudio-light.svg" width="49%"></picture></a>
-<a href="#also-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-more-dark.svg"><img alt="More builds: video pipeline and trading research" src="assets/card-more-light.svg" width="49%"></picture></a>
-</p>
+<p align="center"><img alt="Animated showreel of five projects: Shabbat App (Garmin watch, in use), SheshBesh 65 (live backgammon), Wobble Duel (browser game, in review), BLOX-Z (live on Roblox), NA Studio Editor (paused by test data)" src="assets/showreel.svg" width="100%"></p>
 
 ### Shabbat App for Garmin
 <img src="assets/pill-inuse.svg" height="24" alt="In use"> &nbsp; Monkey C · Garmin Connect IQ · Hebcal API
