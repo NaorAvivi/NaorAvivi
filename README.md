@@ -8,7 +8,7 @@
   &nbsp;
   <a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><img alt="Play BLOX-Z on Roblox" src="assets/btn-bloxz.svg" height="34"></a>
   &nbsp;
-  <a href="#projects"><img alt="Wobble Duel: in review on CrazyGames" src="assets/btn-wobble.svg" height="34"></a>
+  <a href="#wobble-duel"><img alt="Wobble Duel: in review on CrazyGames" src="assets/btn-wobble.svg" height="34"></a>
 </p>
 
 ## About Me
@@ -25,33 +25,77 @@ I'm a Software Engineering student. Outside class I build things that real peopl
 ## Projects
 
 <p align="center">
-<a href="https://github.com/NaorAvivi/shabbat-watch-garmin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/panel-shabbat-dark.svg"><img alt="Shabbat App: a Garmin watch app worn every Shabbat. 8-10% battery for a whole Shabbat, one calendar request covers 15 days offline." src="assets/panel-shabbat-light.svg" width="100%"></picture></a>
-<br><a href="https://github.com/NaorAvivi/shabbat-watch-garmin"><b>Read how it was built, with code excerpts →</b></a>
+<a href="#shabbat-app-for-garmin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-shabbat-dark.svg"><img alt="Shabbat App: Garmin smartwatch, in use" src="assets/card-shabbat-light.svg" width="49%"></picture></a>
+<a href="#wobble-duel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wobble-dark.svg"><img alt="Wobble Duel: browser game, awaiting approval on CrazyGames" src="assets/card-wobble-light.svg" width="49%"></picture></a>
+<a href="#sheshbesh-65"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sheshbesh-dark.svg"><img alt="SheshBesh 65: web and mobile backgammon, live" src="assets/card-sheshbesh-light.svg" width="49%"></picture></a>
+<a href="#roblox-games"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-roblox-dark.svg"><img alt="Roblox Games: BLOX-Z live, 2 more in development" src="assets/card-roblox-light.svg" width="49%"></picture></a>
+<a href="#na-studio-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nastudio-dark.svg"><img alt="NA Studio Editor: offline AI video editor, on hold by decision" src="assets/card-nastudio-light.svg" width="49%"></picture></a>
+<a href="#also-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-more-dark.svg"><img alt="More builds: video pipeline and trading research" src="assets/card-more-light.svg" width="49%"></picture></a>
 </p>
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/panel-wobble-dark.svg"><img alt="Wobble Duel: a cartoon ragdoll throwing duel drawn in code, in review on CrazyGames." src="assets/panel-wobble-light.svg" width="100%"></picture>
-</p>
+### Shabbat App for Garmin
+<img src="assets/pill-inuse.svg" height="24" alt="In use"> &nbsp; Monkey C · Garmin Connect IQ · Hebcal API
 
-<p align="center">
-<a href="https://sheshbesh65.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/panel-sheshbesh-dark.svg"><img alt="SheshBesh 65: live web and mobile backgammon with a full rule engine, bots and ranked online play." src="assets/panel-sheshbesh-light.svg" width="100%"></picture></a>
-<br><a href="https://sheshbesh65.vercel.app"><b>Play SheshBesh 65 →</b></a>
-</p>
+A watch app for the Garmin Instinct 2X that I wear every Shabbat. It shows the time, the weekly Torah portion, and when Shabbat or a holiday starts and ends, with no phone.
 
-<p align="center">
-<a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/panel-roblox-dark.svg"><img alt="BLOX-Z: co-op zombie wave survival, live on Roblox. Lane Crew and Snow Wars are in development." src="assets/panel-roblox-light.svg" width="100%"></picture></a>
-<br><a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><b>Play BLOX-Z on Roblox →</b></a>
-</p>
+<p align="center"><a href="https://github.com/NaorAvivi/shabbat-watch-garmin"><img alt="Illustration of the Shabbat screen on the watch" src="assets/shot-shabbat.svg" width="260"></a></p>
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/panel-nastudio-dark.svg"><img alt="NA Studio Editor: an offline AI video editor, on hold by decision. The local model handled 4 of 13 requests, against 12-13 for paid cloud models." src="assets/panel-nastudio-light.svg" width="100%"></picture>
-</p>
+- **Hardest part:** my watch can't turn off step counting. It took a long stretch of research and experiments to find a way around it.
+- **The battery died in the middle of the first Shabbat.** It emptied about 30% in roughly 12 hours. I traced it to the whole screen being redrawn every second. Now only the seconds are repainted (the dashed box), and the app uses **8-10% for the whole Shabbat**.
+- One calendar request fetches two weeks of data, so the watch works through a multi-day holiday with no phone.
 
-**Also built:** a short-form video pipeline (Remotion, FFmpeg) I used to make sample reels for real creators, and a paper-trading research bench with walk-forward validation (honest result: no reliable edge).
+**[Write-up and code excerpts →](https://github.com/NaorAvivi/shabbat-watch-garmin)**
+
+### Wobble Duel
+<img src="assets/pill-review.svg" height="24" alt="In review"> &nbsp; JavaScript · Canvas 2D (no engine) · Firebase · CrazyGames SDK
+
+A turn-based cartoon throwing duel, submitted to CrazyGames on December 1, 2026. Everything is drawn in code: 12 fighters, 12 weapons and 4 arenas.
+
+<p align="center"><img alt="Wobble Duel gameplay: aim, a flaming axe special, a headshot" src="assets/shot-wobble.gif" width="80%"></p>
+
+- **Both online players must see the same round:** obstacles come from a shared seed and every throw is synced through Firestore.
+- The bot misses its first shot each round and corrects shot by shot, so it plays like a person.
+- Before submitting I checked it against the portal's requirements down to an 800x450 phone screen.
+
+### SheshBesh 65
+<img src="assets/pill-live.svg" height="24" alt="Live"> &nbsp; JavaScript · Vercel serverless · Firebase Auth and Firestore
+
+Backgammon for desktop and phone: a full rule engine, computer opponents, and online play with sign-in, friend tables and ranked games (Elo).
+
+<p align="center"><a href="https://sheshbesh65.vercel.app"><img alt="SheshBesh 65 board" src="assets/shot-sheshbesh.jpg" width="80%"></a></p>
+
+- **Tested with real players:** my father couldn't use the sideways-only phone layout, so I redesigned the board to work held either way.
+- **Deliberate choice:** wagering play-money coins looks legally close to a casino, so I held back real-money purchases until a legal check.
+- **Known limitation:** coins and XP are still written by the client, so they aren't cheat-proof yet.
+
+**[Play it →](https://sheshbesh65.vercel.app)**
+
+### Roblox Games
+<img src="assets/pill-live.svg" height="24" alt="Live"> &nbsp; Luau · Roblox Studio
+
+<p align="center"><a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><img alt="BLOX-Z: Zombie Survival on Roblox" src="assets/shot-bloxz.jpg" width="80%"></a></p>
+
+| Game | What it is | Status |
+|---|---|---|
+| **[BLOX-Z](https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival)** | Co-op zombie wave survival with AI teammates, mobile controls, a Season Pass, and purchases that can't be granted twice | <img src="assets/pill-live.svg" height="20" alt="Live"> |
+| **Lane Crew** | Open-world driving with AI traffic, stunt combos and weather | <img src="assets/pill-dev.svg" height="20" alt="In development"> |
+| **Snow Wars** *(with a teammate)* | Team snowball battle, built phase by phase from a written spec | <img src="assets/pill-dev.svg" height="20" alt="In development"> |
+
+**[Play BLOX-Z →](https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival)**
+
+### NA Studio Editor
+<img src="assets/pill-hold.svg" height="24" alt="On hold"> &nbsp; Python · PyTorch · FFmpeg · llama.cpp · Whisper
+
+A Windows app that edits a raw talking-head clip into a short video **fully offline**, on the user's own GPU. It shipped four installer releases with signed updates.
+- **Why it's on hold:** in my tests the free local model handled 4 of 13 editing requests correctly, against 12-13 of 13 for paid cloud models. The limit was the model, not the engineering, so I stopped instead of polishing it.
+
+### Also Built
+- **Short-form video pipeline** (Remotion, FFmpeg): an AI-directed editing toolkit I used to make sample reels for real creators.
+- **Trading-bot research** (paper trading only): walk-forward validation and significance checks. Honest result: no reliable edge.
 
 ## Now
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-  <img alt="Currently learning Python and CS fundamentals. Stack I've shipped with: JavaScript, Python, Luau, Monkey C, Firebase, Vercel, FFmpeg, Canvas 2D, Roblox Studio, Connect IQ" src="assets/now-light.svg" width="100%">
+  <img alt="Currently learning Python, CS fundamentals and Unreal Engine 5. Stack I've shipped with: JavaScript, Python, Luau, Monkey C, Firebase, Vercel, FFmpeg, Canvas 2D, Roblox Studio, Connect IQ" src="assets/now-light.svg" width="100%">
 </picture>
