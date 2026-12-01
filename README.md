@@ -97,5 +97,5 @@ A Windows app that edits a raw talking-head clip into a short video **fully offl
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-  <img alt="Currently learning Python, CS fundamentals and Unreal Engine 5. Stack I've shipped with: JavaScript, Python, Luau, Monkey C, Firebase, Vercel, FFmpeg, Canvas 2D, Roblox Studio, Connect IQ" src="assets/now-light.svg" width="100%">
+  <img alt="Currently learning Python and CS fundamentals. Stack I've shipped with: JavaScript, Python, Luau, Monkey C, Firebase, Vercel, FFmpeg, Canvas 2D, Roblox Studio, Connect IQ" src="assets/now-light.svg" width="100%">
 </picture>
