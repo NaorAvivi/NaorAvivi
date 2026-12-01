@@ -4,9 +4,11 @@
 </picture>
 
 <p align="center">
-  <a href="https://sheshbesh65.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-sheshbesh-dark.svg"><img alt="Play SheshBesh 65 (live on the web)" src="assets/btn-sheshbesh-light.svg" width="32%"></picture></a>
-  <a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-bloxz-dark.svg"><img alt="Play BLOX-Z (live on Roblox)" src="assets/btn-bloxz-light.svg" width="32%"></picture></a>
-  <a href="#wobble-duel-physics-artillery-duel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-wobble-dark.svg"><img alt="Wobble Duel: in review on CrazyGames" src="assets/btn-wobble-light.svg" width="32%"></picture></a>
+  <a href="https://sheshbesh65.vercel.app"><img alt="Play SheshBesh 65" src="assets/btn-sheshbesh.svg" height="34"></a>
+  &nbsp;
+  <a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><img alt="Play BLOX-Z on Roblox" src="assets/btn-bloxz.svg" height="34"></a>
+  &nbsp;
+  <a href="#wobble-duel-physics-artillery-duel"><img alt="Wobble Duel: in review on CrazyGames" src="assets/btn-wobble.svg" height="34"></a>
 </p>
 
 ## About Me
