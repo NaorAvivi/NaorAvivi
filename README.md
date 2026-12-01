@@ -6,12 +6,16 @@
 <p align="center">
   <a href="https://sheshbesh65.vercel.app"><img alt="Play SheshBesh 65" src="https://img.shields.io/badge/Play-SheshBesh_65-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   &nbsp;
+  <a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><img alt="Play BLOX-Z on Roblox" src="https://img.shields.io/badge/Play-BLOX--Z_on_Roblox-e2231a?style=for-the-badge&logo=roblox&logoColor=white"></a>
+  &nbsp;
+  <a href="#wobble-duel-physics-artillery-duel"><img alt="Wobble Duel: awaiting approval on CrazyGames" src="https://img.shields.io/badge/In_review-Wobble_Duel-d29922?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  &nbsp;
   <a href="https://github.com/NaorAvivi/na-studio-editor-releases"><img alt="NA Studio Editor releases" src="https://img.shields.io/badge/Releases-NA_Studio_Editor-30363d?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ## About Me
 
-I'm a Software Engineering student, learning Python and computer science fundamentals. Outside class I build things that run in the real world: a smartwatch app for my own Shabbat, a live online backgammon game, a physics duel game for a public games portal, published Roblox games, and a desktop video editor that shipped four releases.
+I'm a Software Engineering student, learning Python and computer science fundamentals. Outside class I build things that run in the real world: a smartwatch app for my own Shabbat, a live online backgammon game, a cartoon physics duel now in review on CrazyGames, a live Roblox zombie-survival game, and a desktop video editor that shipped four releases.
 
 I'm upfront about how I work: **AI tools (mostly Claude) write most of my code.** My job is everything around the code: deciding what to build, designing how the pieces fit, writing specifications precise enough to build from, testing on real devices with real users, and refusing to call something done until it actually works. I'm building my own coding skills in parallel, so I can read, question and fix what the AI produces instead of just trusting it.
 
@@ -38,9 +42,9 @@ I'm upfront about how I work: **AI tools (mostly Claude) write most of my code.*
 
 <p align="center">
 <a href="#shabbat-app-for-garmin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-shabbat-dark.svg"><img alt="Shabbat App: Garmin smartwatch, in use" src="assets/card-shabbat-light.svg" width="49%"></picture></a>
-<a href="#wobble-duel-physics-artillery-duel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wobble-dark.svg"><img alt="Wobble Duel: browser game, CrazyGames submission in progress" src="assets/card-wobble-light.svg" width="49%"></picture></a>
+<a href="#wobble-duel-physics-artillery-duel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wobble-dark.svg"><img alt="Wobble Duel: browser game, awaiting approval on CrazyGames" src="assets/card-wobble-light.svg" width="49%"></picture></a>
 <a href="#sheshbesh-65-online-backgammon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sheshbesh-dark.svg"><img alt="SheshBesh 65: web and mobile backgammon, live" src="assets/card-sheshbesh-light.svg" width="49%"></picture></a>
-<a href="#roblox-games"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-roblox-dark.svg"><img alt="Roblox Games: 2 published, 1 in testing" src="assets/card-roblox-light.svg" width="49%"></picture></a>
+<a href="#roblox-games"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-roblox-dark.svg"><img alt="Roblox Games: BLOX-Z live, 2 more in development" src="assets/card-roblox-light.svg" width="49%"></picture></a>
 <a href="#local-ai-video-editor-na-studio-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nastudio-dark.svg"><img alt="NA Studio Editor: offline AI video editor, on hold by decision" src="assets/card-nastudio-light.svg" width="49%"></picture></a>
 <a href="#also-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-more-dark.svg"><img alt="More builds: video pipeline and trading research" src="assets/card-more-light.svg" width="49%"></picture></a>
 </p>
@@ -66,7 +70,11 @@ A watch app for the Garmin Instinct 2X that shows the time, the weekly Torah por
 ![Firebase](https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![CrazyGames](https://img.shields.io/badge/platform-CrazyGames-6842FF?style=flat-square)
 
-A turn-based rooftop throwing duel in the spirit of Bowmasters, built for the CrazyGames web portal in plain HTML/JS with no game engine.
+**Status: awaiting approval on CrazyGames** (submitted December 1, 2026)
+
+<p align="center"><img alt="Wobble Duel gameplay: aim, a flaming axe special, a headshot" src="assets/shot-wobble.gif" width="88%"></p>
+
+A turn-based rooftop throwing duel in the spirit of Bowmasters, built for the CrazyGames web portal in plain HTML/JS with no game engine. Every fighter, weapon and arena is drawn in code in one cartoon style: ink outlines, simple shading, and faces that react when they're hit.
 
 - **Problem:** Make a quick, funny 1v1 game that's fair online and works within a games portal's rules.
 - **Challenge:**
@@ -76,13 +84,16 @@ A turn-based rooftop throwing duel in the spirit of Bowmasters, built for the Cr
 - **Outcome:**
   - 12 fighters with special abilities, a 20-floor tower mode with bosses, online rooms with friend codes, practice mini-games, daily missions and a shop.
   - The shop follows CrazyGames' rules (loot boxes never cost real money).
+  - Before submitting I reviewed it against the portal's quality guidelines at their smallest test sizes (800x450 on phones): every window fits without scrolling, a brand-new player lands straight in a match, and a lone player searching online is moved to a bot match instead of waiting forever.
 
 ### SheshBesh 65: Online Backgammon
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-Serverless-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-**[Play it → sheshbesh65.vercel.app](https://sheshbesh65.vercel.app)** · also submitted to CrazyGames
+**Status: live** · **[Play it → sheshbesh65.vercel.app](https://sheshbesh65.vercel.app)**
+
+<p align="center"><a href="https://sheshbesh65.vercel.app"><img alt="SheshBesh 65 board" src="assets/shot-sheshbesh.jpg" width="88%"></a></p>
 
 A complete backgammon game for desktop and phone, with a full rule engine, computer opponents and online play.
 
@@ -98,11 +109,15 @@ A complete backgammon game for desktop and phone, with a full rule engine, compu
 ### Roblox Games
 ![Luau](https://img.shields.io/badge/Luau-Roblox_Studio-00A2FF?style=flat-square&logo=roblox&logoColor=white)
 
+**BLOX-Z is live** · **[Play it on Roblox →](https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival)** · the other two games are still in development.
+
+<p align="center"><a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><img alt="BLOX-Z: Zombie Survival on Roblox" src="assets/shot-bloxz.jpg" width="88%"></a></p>
+
 | Game | What it is | Systems I designed and directed | Status |
 |---|---|---|---|
-| **BLOX-Z** | Co-op zombie wave survival | Window barricades, wonder weapons, AI teammates that decide when to revive, mobile controls, XP and daily missions, a Season Pass, **purchases that can't be granted twice** | Published |
-| **Lane Crew** | Open-world driving | 9 cars, AI traffic on a lane network, near-miss and stunt combos, day/night and weather, touch controls, a security sweep of every imported script for backdoors | Published |
-| **Snow Wars** *(with a teammate)* | Team snowball battle | Capture-the-flag, build and dodge mechanics, 4 maps, skins and a shop; built strictly phase by phase from a written spec and test plan | Private test build |
+| **[BLOX-Z](https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival)** | Co-op zombie wave survival | Window barricades, wonder weapons, AI teammates that decide when to revive, mobile controls, XP and daily missions, a Season Pass, **purchases that can't be granted twice** | 🟢 **Live** |
+| **Lane Crew** | Open-world driving | 9 cars, AI traffic on a lane network, near-miss and stunt combos, day/night and weather, touch controls, a security sweep of every imported script for backdoors | 🛠️ In development |
+| **Snow Wars** *(with a teammate)* | Team snowball battle | Capture-the-flag, build and dodge mechanics, 4 maps, skins and a shop; built strictly phase by phase from a written spec and test plan | 🛠️ In development |
 
 For BLOX-Z I also launched a YouTube Shorts series and used the retention data (how many viewers kept watching past the first seconds) to redesign the openings of later videos.
 
