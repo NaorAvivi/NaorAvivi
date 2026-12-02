@@ -17,7 +17,7 @@
 
 ## 🎮 Projects
 
-<a href="https://github.com/NaorAvivi/shabbat-watch-garmin"><img alt="Shabbat App spotlight: a Garmin watch app worn every Shabbat. 8-10% battery for a whole Shabbat, step counting turned off, 15 days offline from one request, a 3-second hold to exit." src="assets/spotlight-shabbat.svg" width="100%"></a>
+<a href="https://github.com/NaorAvivi/shabbat-watch-garmin"><img alt="Shabbat App spotlight: a Garmin watch app worn every Shabbat. 8-10% battery for a whole Shabbat, no steps or activity logged through a workaround for a limit of Garmin's SDK, 15 days offline from one request, a 3-second hold to exit." src="assets/spotlight-shabbat.svg" width="100%"></a>
 
 <p align="center">
 <a href="https://sheshbesh65.vercel.app"><img alt="SheshBesh 65: live backgammon" src="assets/card-sheshbesh.svg" width="49%"></a>
@@ -27,7 +27,7 @@
 
 | Project | Link | What I'm proud of | Status |
 |---|---|---|---|
-| ⌚ **Shabbat App** | [Write-up](https://github.com/NaorAvivi/shabbat-watch-garmin) | Battery from ~30% per 12 h to **8-10% per Shabbat** | 🔵 In use |
+| ⌚ **Shabbat App** | [Write-up](https://github.com/NaorAvivi/shabbat-watch-garmin) | **Steps stopped** via an SDK workaround · battery from ~30% per 12 h to **8-10% per Shabbat** | 🔵 In use |
 | 🎲 **SheshBesh 65** | [Play](https://sheshbesh65.vercel.app) | Rule engine, bots, **ranked online play (Elo)** | 🟢 Live |
 | 🧟 **BLOX-Z** | [Play](https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival) | AI teammates, **purchases that can't be granted twice** | 🟢 Live |
 | 🚗 **Lane Crew** · ❄️ **Snow Wars** | | Two more Roblox games | 🟣 In development |
