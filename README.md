@@ -7,14 +7,12 @@
   <a href="https://sheshbesh65.vercel.app"><img alt="Play SheshBesh 65" src="assets/btn-sheshbesh.svg" height="34"></a>
   &nbsp;
   <a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><img alt="Play BLOX-Z on Roblox" src="assets/btn-bloxz.svg" height="34"></a>
-  &nbsp;
-  <a href="#-projects"><img alt="Wobble Duel: in review on CrazyGames" src="assets/btn-wobble.svg" height="34"></a>
 </p>
 
 ## 👋 Hi, I'm Naor
 
 - 🎓 Software engineering student
-- 🚀 I build things people use: a watch app I wear every Shabbat, an online backgammon game, a live Roblox game, and a browser game in review on CrazyGames
+- 🚀 I build things people use: a watch app I wear every Shabbat, an online backgammon game, and a live Roblox game
 - 🤖 AI coding assistants write most of my code. I decide what to build, design it, test it on real devices and real users, and ship it
 
 ## 🎮 Projects
@@ -22,7 +20,6 @@
 <a href="https://github.com/NaorAvivi/shabbat-watch-garmin"><img alt="Shabbat App spotlight: a Garmin watch app worn every Shabbat. 8-10% battery for a whole Shabbat, step counting turned off, 15 days offline from one request, a 3-second hold to exit." src="assets/spotlight-shabbat.svg" width="100%"></a>
 
 <p align="center">
-<a href="#-projects"><img alt="Wobble Duel: browser game in review on CrazyGames" src="assets/card-wobble.svg" width="49%"></a>
 <a href="https://sheshbesh65.vercel.app"><img alt="SheshBesh 65: live backgammon" src="assets/card-sheshbesh.svg" width="49%"></a>
 <a href="https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival"><img alt="BLOX-Z: live on Roblox" src="assets/card-bloxz.svg" width="49%"></a>
 <a href="#-projects"><img alt="NA Studio Editor: paused by test data" src="assets/card-nastudio.svg" width="49%"></a>
@@ -32,7 +29,6 @@
 |---|---|---|---|
 | ⌚ **Shabbat App** | [Write-up](https://github.com/NaorAvivi/shabbat-watch-garmin) | Battery from ~30% per 12 h to **8-10% per Shabbat** | 🔵 In use |
 | 🎲 **SheshBesh 65** | [Play](https://sheshbesh65.vercel.app) | Rule engine, bots, **ranked online play (Elo)** | 🟢 Live |
-| 🪓 **Wobble Duel** | Soon | **12 fighters, 12 weapons, 4 arenas**, all drawn in code | 🟡 In review |
 | 🧟 **BLOX-Z** | [Play](https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival) | AI teammates, **purchases that can't be granted twice** | 🟢 Live |
 | 🚗 **Lane Crew** · ❄️ **Snow Wars** | | Two more Roblox games | 🟣 In development |
 | 🎬 **NA Studio Editor** | | Paused on purpose: the local model got **4 of 13** right | ⚪ On hold |
