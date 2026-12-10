@@ -19,10 +19,7 @@
 
 ## 🏆 My game got accepted to CrazyGames
 
-<a href="https://www.crazygames.com/game/swerve-free-kick-duel"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/swerve-hero-still.webp">
-  <img alt="SWERVE: Free Kick Duel, my own 3D football game, accepted and live on CrazyGames. 4,000+ plays and 3,500+ players in the first 3 days, 5 days from first commit to submission, live 1v1 online duels on PC and phone. Click to play." src="assets/swerve-hero.webp" width="100%">
-</picture></a>
+<a href="https://www.crazygames.com/game/swerve-free-kick-duel"><img alt="SWERVE: Free Kick Duel, my own 3D football game, accepted and live on CrazyGames. 4,000+ plays and 3,500+ players in the first 3 days, 5 days from first commit to submission, live 1v1 online duels on PC and phone. Click to play." src="assets/swerve-hero.webp" width="100%"></a>
 
 ## 🎮 More projects
 
