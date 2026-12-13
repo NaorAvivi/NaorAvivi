@@ -19,7 +19,7 @@
 
 ## 🏆 My game got accepted to CrazyGames
 
-<a href="https://www.crazygames.com/game/swerve-free-kick-duel"><img alt="SWERVE: Free Kick Duel, my own 3D football game, accepted and live on CrazyGames. 4,000+ plays and 3,500+ players in the first 3 days, 5 days from first commit to submission, live 1v1 online duels on PC and phone. Click to play." src="assets/swerve-hero.webp" width="100%"></a>
+<a href="https://www.crazygames.com/game/swerve-free-kick-duel"><img alt="SWERVE: Free Kick Duel, my own 3D football game, accepted and live on CrazyGames. 9,100+ plays and 7,900+ players in the first 6 days, 5 days from first commit to submission, live 1v1 online duels on PC and phone. Click to play." src="assets/swerve-hero.webp" width="100%"></a>
 
 ## 🎮 More projects
 
@@ -32,7 +32,7 @@
 
 | Project | Link | What I'm proud of | Status |
 |---|---|---|---|
-| ⚽ **SWERVE** | [Play](https://www.crazygames.com/game/swerve-free-kick-duel) | **Accepted to CrazyGames** · **4,000+ plays** in the first 3 days · live 1v1 online duels | 🟢 Live |
+| ⚽ **SWERVE** | [Play](https://www.crazygames.com/game/swerve-free-kick-duel) | **Accepted to CrazyGames** · **9,100+ plays** in the first 6 days · live 1v1 online duels | 🟢 Live |
 | ⌚ **Shabbat App** | [Write-up](https://github.com/NaorAvivi/shabbat-watch-garmin) | **Steps stopped** via an SDK workaround · battery from ~30% per 12 h to **8-10% per Shabbat** | 🔵 In use |
 | 🎲 **SheshBesh 65** | [Play](https://sheshbesh65.vercel.app) | Rule engine, bots, **ranked online play (Elo)** | 🟢 Live |
 | 🧟 **BLOX-Z** | [Play](https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival) | AI teammates, **purchases that can't be granted twice** | 🟢 Live |
