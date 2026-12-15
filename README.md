@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.crazygames.com/game/swerve-free-kick-duel"><img alt="Play SWERVE on CrazyGames" src="assets/btn-swerve.svg" height="34"></a>
+  <a href="https://swervefreekick.com"><img alt="Play SWERVE at swervefreekick.com" src="assets/btn-swerve.svg" height="34"></a>
   &nbsp;
   <a href="https://sheshbesh65.vercel.app"><img alt="Play SheshBesh 65" src="assets/btn-sheshbesh.svg" height="34"></a>
   &nbsp;
@@ -14,12 +14,12 @@
 ## 👋 Hi, I'm Naor
 
 - 🎓 Software engineering student
-- 🚀 I build things people use: a 3D football game **accepted to CrazyGames**, a watch app I wear every Shabbat, an online backgammon game, and a live Roblox game
+- 🚀 I build things people use: a 3D football game with **9,100+ plays in its first 6 days**, a watch app I wear every Shabbat, an online backgammon game, and a live Roblox game
 - 🤖 AI coding assistants write most of my code. I decide what to build, design it, test it on real devices and real users, and ship it
 
-## 🏆 My game got accepted to CrazyGames
+## 🏆 My own 3D football game, played by thousands
 
-<a href="https://www.crazygames.com/game/swerve-free-kick-duel"><img alt="SWERVE: Free Kick Duel, my own 3D football game, accepted and live on CrazyGames. 9,100+ plays and 7,900+ players in the first 6 days, 5 days from first commit to submission, live 1v1 online duels on PC and phone. Click to play." src="assets/swerve-hero.webp" width="100%"></a>
+<a href="https://swervefreekick.com"><img alt="SWERVE: Free Kick Duel, my own 3D football game, live at swervefreekick.com. 9,100+ plays and 7,900+ players in the first 6 days, 5 days from first commit to going live, live 1v1 online duels on PC and phone. Click to play." src="assets/swerve-hero.webp" width="100%"></a>
 
 ## 🎮 More projects
 
@@ -32,7 +32,7 @@
 
 | Project | Link | What I'm proud of | Status |
 |---|---|---|---|
-| ⚽ **SWERVE** | [Play](https://www.crazygames.com/game/swerve-free-kick-duel) | **Accepted to CrazyGames** · **9,100+ plays** in the first 6 days · live 1v1 online duels | 🟢 Live |
+| ⚽ **SWERVE** | [Play](https://swervefreekick.com) | **9,100+ plays** and **7,900+ players** in the first 6 days · live 1v1 online duels · its own site and server | 🟢 Live |
 | ⌚ **Shabbat App** | [Write-up](https://github.com/NaorAvivi/shabbat-watch-garmin) | **Steps stopped** via an SDK workaround · battery from ~30% per 12 h to **8-10% per Shabbat** | 🔵 In use |
 | 🎲 **SheshBesh 65** | [Play](https://sheshbesh65.vercel.app) | Rule engine, bots, **ranked online play (Elo)** | 🟢 Live |
 | 🧟 **BLOX-Z** | [Play](https://www.roblox.com/games/133251447989178/BLOX-Z-Zombie-Survival) | AI teammates, **purchases that can't be granted twice** | 🟢 Live |
